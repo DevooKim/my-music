@@ -1,7 +1,7 @@
 import { S3Client, GetObjectCommand, PutObjectCommand, ListObjectsV2Command } from "@aws-sdk/client-s3";
 
 export const s3 = new S3Client({ region: process.env.S3_REGION || "ap-northeast-2" });
-export const BUCKET = process.env.S3_BUCKET || "my-music-ranking";
+export const BUCKET = process.env.S3_BUCKET || "my-music-devoo";
 
 export const s3Paths = {
   // Raw 데이터 (주간 단위 누적)

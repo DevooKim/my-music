@@ -1,6 +1,6 @@
 import type { ChartItem } from "@/lib/types/played";
 
-const BUCKET = process.env.S3_BUCKET || "my-music-ranking";
+const BUCKET = process.env.S3_BUCKET || "my-music-devoo";
 
 interface AggregatedRow {
   trackId: string;

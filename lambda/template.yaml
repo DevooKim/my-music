@@ -1,6 +1,6 @@
 AWSTemplateFormatVersion: '2010-09-09'
 Transform: AWS::Serverless-2016-10-31
-Description: Music Ranking Lambda Functions
+Description: my-music Lambda Functions
 
 Globals:
   Function:
@@ -21,7 +21,7 @@ Globals:
 Parameters:
   S3BucketName:
     Type: String
-    Default: my-music-ranking
+    Default: my-music-devoo
     Description: Existing S3 bucket name for storing music data
   SpotifyClientId:
     Type: String
@@ -56,6 +56,7 @@ Resources:
         EntryPoints:
           - collector/handler.ts
     Properties:
+      FunctionName: my-music-collector
       CodeUri: .
       Handler: handler.handler
       Description: Collect Spotify recently played tracks
@@ -90,6 +91,7 @@ Resources:
         EntryPoints:
           - weekly-processor/handler.ts
     Properties:
+      FunctionName: my-music-weekly-processor
       CodeUri: .
       Handler: handler.handler
       Description: Merge weekly raw data and generate weekly chart
@@ -121,6 +123,7 @@ Resources:
         EntryPoints:
           - monthly-processor/handler.ts
     Properties:
+      FunctionName: my-music-monthly-processor
       CodeUri: .
       Handler: handler.handler
       Description: Generate monthly chart

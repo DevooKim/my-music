@@ -162,7 +162,7 @@ export function buildTrackStatsNotificationPayload(context: TrackStatsNotificati
   ];
 
   return {
-    username: "my-music-ranking",
+    username: "my-music",
     embeds: [
       {
         title: "track-stats",
@@ -199,7 +199,7 @@ export function buildReauthReminderPayload(
       : `${context.remainingDays}일 전`;
 
   return {
-    username: "my-music-ranking",
+    username: "my-music",
     embeds: [
       {
         title: `Spotify 재승인 ${remainingLabel}`,
@@ -234,7 +234,7 @@ export function buildCollectorFailurePayload(
     : "error";
 
   return {
-    username: "my-music-ranking",
+    username: "my-music",
     embeds: [
       {
         title: context.requiresReauthorization

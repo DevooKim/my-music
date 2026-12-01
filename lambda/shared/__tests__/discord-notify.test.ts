@@ -74,7 +74,7 @@ describe("sendDiscordNotification", () => {
   test("skips when webhook URL is missing", async () => {
     await expect(
       sendDiscordNotification({
-        username: "my-music-ranking",
+        username: "my-music",
         embeds: [],
       }),
     ).resolves.toBe(false);

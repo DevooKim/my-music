@@ -46,6 +46,7 @@ if [ "$1" == "--guided" ]; then
     sam deploy --guided --template-file .aws-sam/build/template.yaml \
         --s3-bucket "$S3_ARTIFACTS_BUCKET" \
         --parameter-overrides \
+        "S3BucketName=${S3_BUCKET_NAME:-my-music-devoo}" \
         "SpotifyClientId=$SPOTIFY_CLIENT_ID" \
         "SpotifyClientSecret=$SPOTIFY_CLIENT_SECRET" \
         "SpotifyRefreshToken=$SPOTIFY_REFRESH_TOKEN" \
@@ -54,12 +55,13 @@ if [ "$1" == "--guided" ]; then
 else
     sam deploy --template-file .aws-sam/build/template.yaml \
         --config-file "$SCRIPT_DIR/samconfig.toml" \
-        --stack-name my-music-ranking \
+        --stack-name my-music \
         --region "${AWS_REGION:-ap-northeast-2}" \
         --capabilities CAPABILITY_IAM \
         --no-confirm-changeset \
         --s3-bucket "$S3_ARTIFACTS_BUCKET" \
         --parameter-overrides \
+        "S3BucketName=${S3_BUCKET_NAME:-my-music-devoo}" \
         "SpotifyClientId=$SPOTIFY_CLIENT_ID" \
         "SpotifyClientSecret=$SPOTIFY_CLIENT_SECRET" \
         "SpotifyRefreshToken=$SPOTIFY_REFRESH_TOKEN" \

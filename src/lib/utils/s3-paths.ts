@@ -1,4 +1,4 @@
-const BUCKET = process.env.S3_BUCKET || "my-music-ranking";
+const BUCKET = process.env.S3_BUCKET || "my-music-devoo";
 const BASE_PATH = "played";
 
 export const s3Paths = {

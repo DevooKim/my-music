@@ -5,7 +5,7 @@ export const bucketName =
   process.env.S3_BUCKET_NAME ||
   process.env.AWS_BUCKET_NAME ||
   process.env.S3_BUCKET ||
-  "my-music-ranking";
+  "my-music-devoo";
 const region =
   process.env.S3_REGION || "ap-northeast-2";
 const parseIntOrDefault = (value: string | undefined, fallback: number): number => {
