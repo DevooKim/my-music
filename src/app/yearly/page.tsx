@@ -17,7 +17,7 @@ export default async function YearlyPage() {
     <main className="mx-auto flex w-full max-w-5xl flex-col gap-6 px-4 py-6 sm:py-10">
       <header className="flex flex-col gap-3">
         <p className="text-sm font-semibold tracking-[0.2em] text-[#78f0b8]">
-          MUSIC RANKING
+          my-music
         </p>
         <h1 className="text-4xl font-bold leading-tight text-white sm:text-5xl">
           연간 데이터

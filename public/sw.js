@@ -1,4 +1,4 @@
-const SHELL_CACHE = "my-music-ranking-shell-v2";
+const SHELL_CACHE = "my-music-shell-v3";
 
 const SHELL_ASSETS = [
   "/",
@@ -7,6 +7,7 @@ const SHELL_ASSETS = [
   "/pwa-512.png",
   "/pwa-192.svg",
   "/pwa-512.svg",
+  "/apple-touch-icon.png",
   "/favicon.ico",
 ];
 

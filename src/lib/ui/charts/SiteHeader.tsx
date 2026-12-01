@@ -32,11 +32,11 @@ export const SiteHeader = ({ activeScope, periods }: SiteHeaderProps) => {
         <Link href="/" className="flex items-center gap-3">
           <img
             src="/logo.svg"
-            alt="My Music Ranking logo"
+            alt="my-music logo"
             className="h-9 w-auto flex-none sm:h-10"
           />
           <span className="text-sm font-semibold tracking-[0.12em] text-[#b7ffe0] sm:text-base">
-            My Music Ranking
+            my-music
           </span>
         </Link>
         <nav className="grid w-full grid-cols-4 gap-2 text-xs sm:flex sm:w-auto sm:gap-2 sm:text-sm">

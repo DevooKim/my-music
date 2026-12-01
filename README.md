@@ -61,4 +61,4 @@ cd lambda && ./deploy.sh
 The reauthorization tool opens Spotify in the browser and writes the new refresh
 token directly to the gitignored `lambda/.env.lambda` file. It never prints the
 token to the terminal.
-# my-music-ranking
+# my-music

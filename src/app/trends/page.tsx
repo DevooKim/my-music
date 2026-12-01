@@ -14,7 +14,7 @@ import { RankTrendSection } from "@/lib/ui/charts/RankTrendSection";
 import { SiteHeader } from "@/lib/ui/charts/SiteHeader";
 
 export const metadata: Metadata = {
-  title: "랭킹 그래프 | my-music-ranking",
+  title: "랭킹 그래프 | my-music",
   description: "주간·월간 탑 10 트랙·아티스트의 순위 변화 그래프",
 };
 
