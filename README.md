@@ -29,12 +29,12 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy (myserver)
+## 배포 (myserver)
 
-The app runs on myserver as a podman stack (tailscale → caddy → app), reachable
-only on the tailnet at https://my-music.tail354172.ts.net. Stack files live in
-`~/containers/my-music` and the systemd user unit is `my-music.service`.
-To deploy the latest `main`:
+앱은 myserver에서 podman 스택(tailscale → caddy → app)으로 돌고, tailnet 안에서만
+https://my-music.tail354172.ts.net 으로 접속할 수 있다. 스택 파일은
+`~/containers/my-music` 에 있고 systemd 사용자 유닛 이름은 `my-music.service` 다.
+최신 `main` 을 배포하려면:
 
 ```bash
 systemd-run --user --unit=my-music-build --collect \
