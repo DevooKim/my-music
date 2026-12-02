@@ -29,7 +29,7 @@
 - 시간대/주차 계산은 KST ISO 기준(월요일 시작).
 
 ## 4) 공개 인터페이스(공유 타입)
-- 추천 타입 정의: `/Users/hyunwookim/Dev/project/my-music-ranking/src/lib/domain/charts/types.ts`
+- 추천 타입 정의: `/Users/hyunwookim/Dev/project/web/my-music/src/lib/domain/charts/types.ts`
 - 핵심 타입
   - `ChartType = "weekly" | "monthly" | "yearly"`
   - `ChartResponse { type, period, generatedAt, items }`
