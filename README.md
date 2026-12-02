@@ -29,11 +29,17 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+## Deploy (myserver)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The app runs on myserver as a podman stack (tailscale → caddy → app), reachable
+only on the tailnet at https://my-music.tail354172.ts.net. Stack files live in
+`~/containers/my-music` and the systemd user unit is `my-music.service`.
+To deploy the latest `main`:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+systemd-run --user --unit=my-music-build --collect \
+  --working-directory=/home/hyunwookim/containers/my-music ./manage.sh deploy
+```
 
 ## Collector Discord alerts
 
